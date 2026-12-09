@@ -1,0 +1,8 @@
+# Ignorer tous les fichiers et dossiers
+/*
+
+# Ne pas ignorer le fichier .gitignore lui-même (recommandé)
+!.gitignore
+
+# Ne pas ignorer le dossier UE5_03 et tout son contenu
+!UE5_03/
