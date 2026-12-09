@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bibliothèque - Ventes</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+</head>
+<body class="container py-4">
+    <header class="text-center mb-4">
+        <h1 class="mb-3">Bibliothèque</h1>
+        <nav class="d-flex justify-content-center gap-3">
+            <a class="btn btn-outline theme-primary" href="./index.html">Accueil</a>
+            <a class="btn btn-outline theme-primary" href="./livres.html">Livres</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="mb-5">
+            <h2 class="h4 mb-3">Ventes des Romans</h2>
+            <div class="card p-3">
+                <canvas id="graphique1"></canvas>
+            </div>
+        </section>
+
+        <section class="mb-4">
+            <h2 class="h4 mb-3">Ventes des BD</h2>
+            <div class="card p-3">
+                <canvas id="graphique2"></canvas>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
